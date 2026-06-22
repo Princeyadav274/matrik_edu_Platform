@@ -1,0 +1,330 @@
+.showcase-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+/* Project Display Card */
+.project-display-card {
+  padding: 2.25rem;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(120% 120% at 0% 0%, var(--accent-glow) 0%, var(--bg-surface) 100%);
+  border: 1px solid var(--border);
+  margin-bottom: 2.5rem;
+}
+
+.project-info-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.project-title-area {
+  flex: 1;
+  min-width: 300px;
+}
+
+.project-title-area h2 {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+
+.project-desc {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.project-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.project-tech-stack {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  border-top: 1px solid var(--border-light);
+  padding-top: 1.25rem;
+}
+
+.tech-stack-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tech-tag {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+}
+
+/* Showcase Grid Layout */
+.showcase-grid-layout {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.review-history-section {
+  flex: 2.2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 0.25rem;
+}
+
+.reviewers-sidebar {
+  flex: 1;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.sidebar-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+/* Review Cards */
+.requests-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.request-card {
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+}
+
+.request-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 0.75rem;
+}
+
+.reviewer-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.reviewer-avatar-mini {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 1px solid var(--border-hover);
+}
+
+.reviewer-meta-text {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.request-card-details {
+  margin-bottom: 1.25rem;
+}
+
+.meta-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.ask-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--border);
+  line-height: 1.5;
+}
+
+/* Feedback Response Box */
+.feedback-response {
+  padding: 1.25rem;
+  background: rgba(16, 185, 129, 0.03);
+  border: 1px solid rgba(16, 185, 129, 0.15);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.feedback-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reviewer-name-badge {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--badge-accent-text);
+}
+
+.feedback-rating {
+  display: flex;
+  gap: 0.15rem;
+}
+
+.star-filled {
+  fill: #f59e0b;
+  color: #f59e0b;
+}
+
+.feedback-comments {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.feedback-date {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.feedback-pending {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem;
+  background: var(--badge-orange-bg);
+  border: 1px dashed var(--badge-orange-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  color: var(--badge-orange-text);
+}
+
+/* Experts Sidebar list */
+.experts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.expert-item-card {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.01);
+  border-color: var(--border-light);
+  gap: 0.75rem;
+  position: relative;
+}
+
+.expert-avatar-sidebar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 1px solid var(--border-light);
+}
+
+.expert-details-sidebar {
+  flex: 1;
+  min-width: 0;
+}
+
+.expert-details-sidebar h4 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.expert-details-sidebar p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.expert-skills-row {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+  overflow-x: hidden;
+}
+
+.tag-micro {
+  font-size: 0.65rem;
+  padding: 0.05rem 0.35rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  color: var(--text-secondary);
+}
+
+.btn-icon-only {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.btn-icon-only:hover {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+
+@media (max-width: 1024px) {
+  .showcase-grid-layout {
+    flex-direction: column;
+  }
+  .reviewers-sidebar {
+    width: 100%;
+  }
+}

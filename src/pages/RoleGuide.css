@@ -1,0 +1,250 @@
+.role-guide-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.guide-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.guide-back-btn:hover {
+  color: var(--primary);
+}
+
+.guide-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.guide-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+}
+
+.guide-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Tabs */
+.guide-tabs-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 2rem;
+}
+
+.guide-tab-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.guide-tab-btn:hover {
+  color: var(--text-primary);
+  background: var(--btn-outline-hover-bg);
+}
+
+.guide-tab-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  box-shadow: 0 4px 12px var(--primary-glow);
+}
+
+/* Guide Content Card */
+.guide-content-wrapper {
+  padding: 2.5rem;
+  border-radius: var(--radius-lg);
+  min-height: 400px;
+}
+
+.guide-pane h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.pane-intro {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Timeline */
+.procedure-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+  padding-left: 3rem;
+  margin-bottom: 2.5rem;
+}
+
+.procedure-timeline::before {
+  content: '';
+  position: absolute;
+  left: 17px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: var(--border);
+}
+
+.step-item {
+  display: flex;
+  position: relative;
+}
+
+.step-number {
+  position: absolute;
+  left: -3rem;
+  top: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 2.5px solid var(--primary);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  z-index: 2;
+  box-shadow: 0 0 10px var(--primary-glow);
+}
+
+.step-details h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+}
+
+.step-details p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.step-details a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Requirements alert block */
+.guide-requirements-box {
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.guide-requirements-box h3 {
+  color: var(--accent-orange);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.guide-requirements-box ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.guide-requirements-box li {
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.guide-requirements-box li::before {
+  content: '•';
+  color: var(--accent-orange);
+  font-size: 1.25rem;
+  position: absolute;
+  left: 0;
+  top: -2px;
+}
+
+/* Tip block inside steps */
+.guide-tip-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--badge-primary-bg);
+  border: 1px solid var(--badge-primary-border);
+  color: var(--badge-primary-text);
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.guide-tip-banner svg {
+  color: var(--primary);
+}
+
+.pane-cta-row {
+  display: flex;
+  justify-content: flex-start;
+  border-top: 1px solid var(--border-light);
+  padding-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .guide-tabs-container {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+  
+  .guide-content-wrapper {
+    padding: 1.5rem;
+  }
+  
+  .procedure-timeline {
+    padding-left: 2.5rem;
+  }
+  
+  .step-number {
+    left: -2.5rem;
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+    top: 2px;
+  }
+}
